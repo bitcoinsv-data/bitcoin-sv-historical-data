@@ -15,4 +15,4 @@ The datasets provided here (`.csv` and `.json` format) are updated every Monday 
 * `bsv-rich-list-YYYY-MM-DD.csv` — top 100 BSV addresses by balance per update. Source: the [BananaBlocks](https://bananablocks.com/richlist) rich-list API, which ranks every script type. Snapshots dated 2026-09-08 and later include P2SH (`3...`) addresses; earlier snapshots came from the Bitails rich endpoint, which lists P2PKH (`1...`) addresses only, so a few P2SH holders are absent from those files.
 * `bsv-rich-list-dormant.json` — for each top-100 address, the date its coins last moved (the latest transaction that spent from it or added at least 1 BSV to it) and its balance at that update. Source: [BananaBlocks](https://bananablocks.com/) address history.
 ---
-*Data provided and maintained by the [bitcoinsv.it](https://bitcoinsv.it) team.*
+*Data provided and maintained by BSV Data.*
