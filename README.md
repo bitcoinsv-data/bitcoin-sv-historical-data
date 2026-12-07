@@ -8,7 +8,7 @@ This repository contains open-source datasets tracking the Bitcoin SV (BSV) netw
 ## 📂 About the Data
 The datasets provided here (`.csv` and `.json` format) are updated every Monday and are free to use for academic research, crypto journalism, and development.
 
-*(Last updated: November 30, 2026)*
+*(Last updated: December 7, 2026)*
 
 **Included files:**
 * `bsv-mining-difficulty-YYYY-MM-DD.csv` — network difficulty and price snapshot per update
