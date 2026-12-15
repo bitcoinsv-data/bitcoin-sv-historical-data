@@ -1,47 +1,43 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-15",
  "source": "BananaBlocks",
  "definition": "last_moved is the date of the latest transaction that spent from the address or added at least 1 BSV to it.",
  "addresses": {
   "1A6ud3LrKkPqkwrbGmxu84YTsaJX51SmW": {
-   "balance_sat": 188424512996208,
-   "last_moved": "2026-12-07"
+   "balance_sat": 186925008036885,
+   "last_moved": "2026-12-15"
   },
   "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": {
-   "balance_sat": 38791023685046,
-   "last_moved": "2026-12-07"
+   "balance_sat": 45140498039049,
+   "last_moved": "2026-12-15"
   },
   "1FwkaAidQ4tnzFmBfEqbXJU4EzjRNshFT5": {
    "balance_sat": 36451030069907,
    "last_moved": "2026-10-08"
   },
   "1HJyBhsNzmFD7cePZc3kZpc92WvUW9JyEv": {
-   "balance_sat": 29235686651727,
-   "last_moved": "2026-12-07"
+   "balance_sat": 29296444117137,
+   "last_moved": "2026-12-15"
   },
   "1JLp73BGTdWAoMsPasJ7k7GuoA9Yq2XFFY": {
-   "balance_sat": 24917925236510,
-   "last_moved": "2026-12-07"
+   "balance_sat": 24917695952790,
+   "last_moved": "2026-12-15"
   },
   "1D7c9BTBgo4EDtN4zwYHj9p7hxBiYTuymf": {
    "balance_sat": 17890182260131,
    "last_moved": "2026-09-30"
   },
+  "12ov5BL4NbCn8GsdeV6fdPa5HrHGsdAopK": {
+   "balance_sat": 15520971509057,
+   "last_moved": "2026-12-15"
+  },
   "153GYbQtzTXUXpVx5QgSKdDh2ozGPPSWYc": {
    "balance_sat": 15054065415291,
    "last_moved": "2026-09-22"
   },
-  "12ov5BL4NbCn8GsdeV6fdPa5HrHGsdAopK": {
-   "balance_sat": 14806374712070,
-   "last_moved": "2026-12-07"
-  },
   "1Ny4qtQkChVnSYYrSDdF38W1XKsS3FjAc5": {
    "balance_sat": 14760288721392,
    "last_moved": "2021-07-13"
-  },
-  "1A6QakGTRESTadCMGvPfLMiMf7ioVAMbWN": {
-   "balance_sat": 13979990342975,
-   "last_moved": "2026-12-07"
   },
   "13Zp4xBptPZiGDu8Bur3L4F1QK2ZARcpiE": {
    "balance_sat": 13500002162459,
@@ -50,6 +46,10 @@
   "1FTHjBpyCn6wyh4fjYmn1CS8qWa9eG8gZj": {
    "balance_sat": 12500000143837,
    "last_moved": "2025-09-03"
+  },
+  "1A6QakGTRESTadCMGvPfLMiMf7ioVAMbWN": {
+   "balance_sat": 12057190339690,
+   "last_moved": "2026-12-15"
   },
   "1GmVsyUaQ49LNNVyBmwyR4czfqk966MHw8": {
    "balance_sat": 11737658203147,
@@ -91,9 +91,9 @@
    "balance_sat": 6835904416179,
    "last_moved": "2024-09-19"
   },
-  "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": {
-   "balance_sat": 6664161694731,
-   "last_moved": "2026-12-07"
+  "1B1XUM89d4zmzpQjhQqs4ykZ1uNt8LKNLr": {
+   "balance_sat": 6651412300000,
+   "last_moved": "2026-12-15"
   },
   "1Tz3P9kov7bDuVbPFsFrAXd3XooEWoAD8": {
    "balance_sat": 6586892925849,
@@ -111,10 +111,6 @@
    "balance_sat": 5388005999422,
    "last_moved": "2014-05-27"
   },
-  "1B1XUM89d4zmzpQjhQqs4ykZ1uNt8LKNLr": {
-   "balance_sat": 5351312300000,
-   "last_moved": "2026-12-07"
-  },
   "13yBADPbx89Lhh8Efh9oixamge5SRfrv1a": {
    "balance_sat": 5317794902933,
    "last_moved": "2026-12-07"
@@ -130,6 +126,10 @@
   "1EfBMK9q6rGFZazeF7jyNdTgqGYgcDgRE5": {
    "balance_sat": 4826037223909,
    "last_moved": "2017-06-07"
+  },
+  "1MEgvCRGTE6DCdfeDPYpDzPXx9r5Ts4KL9": {
+   "balance_sat": 4674849044138,
+   "last_moved": "2026-12-14"
   },
   "193i1r6YXUb9FdhYf5uUXVA6jAu4kU4ARK": {
    "balance_sat": 4519897907995,
@@ -252,12 +252,8 @@
    "last_moved": "2013-02-01"
   },
   "1BA47GLhQZrTtPt21CJ73cY9YSSsCXX7gF": {
-   "balance_sat": 1909372007439,
-   "last_moved": "2026-12-07"
-  },
-  "1AweHhoN3Sf2kVudjwBiQq3J9ZPrt1yNnC": {
-   "balance_sat": 1779766624035,
-   "last_moved": "2026-12-07"
+   "balance_sat": 1844676801879,
+   "last_moved": "2026-12-15"
   },
   "1MYWaeGdVCWaYavoa4A2qvyLCMEJXLrPTR": {
    "balance_sat": 1567826815119,
@@ -275,13 +271,17 @@
    "balance_sat": 1499999999814,
    "last_moved": "2025-05-28"
   },
-  "1QLL4sW1QEGqkRhypGYjJhXBanyBS5PMBR": {
-   "balance_sat": 1493088718165,
-   "last_moved": "2026-12-07"
+  "1AYtgNPsGfcM3SPs4ReMHtvBwKnJKp3VSB": {
+   "balance_sat": 1493088719336,
+   "last_moved": "2026-12-10"
   },
   "1KFL2r9QP24m2QCYFXHp7EkfqQt77Teuws": {
    "balance_sat": 1486430114210,
    "last_moved": "2025-10-23"
+  },
+  "1AweHhoN3Sf2kVudjwBiQq3J9ZPrt1yNnC": {
+   "balance_sat": 1472262048535,
+   "last_moved": "2026-12-15"
   },
   "1K6vuywoKjUybpBNmVD4W3i8BZdRazfQKm": {
    "balance_sat": 1456000134595,
@@ -294,6 +294,10 @@
   "37HcFH2VY8oZzNtvtGddB24KMkzkP4YZRd": {
    "balance_sat": 1403565274204,
    "last_moved": "2020-01-07"
+  },
+  "1HDZzy8BTTJ5vk7rbH9MmPuvZEuxBtMPSR": {
+   "balance_sat": 1397471075144,
+   "last_moved": "2026-12-15"
   },
   "16r8K5seSjvd8BLY2z1irUDDArxripApD6": {
    "balance_sat": 1368361532601,
@@ -319,10 +323,6 @@
    "balance_sat": 1300009999717,
    "last_moved": "2025-03-25"
   },
-  "1LiTwSeexn7HjF5MR6ySYD6kGbV13dptJF": {
-   "balance_sat": 1253770228436,
-   "last_moved": "2026-12-07"
-  },
   "123nUo4Q8nm3QBs6K4NZrPt25iQdWAChtp": {
    "balance_sat": 1253659632884,
    "last_moved": "2025-05-12"
@@ -334,10 +334,6 @@
   "1CK9ewuxg7AUirYGvqdbLAb9g4RWPFLaV4": {
    "balance_sat": 1232599989743,
    "last_moved": "2019-01-18"
-  },
-  "1HDZzy8BTTJ5vk7rbH9MmPuvZEuxBtMPSR": {
-   "balance_sat": 1224254185253,
-   "last_moved": "2026-12-07"
   },
   "1HaXX9uDZTNhEJVT6QGY35Cd6mqms1upnf": {
    "balance_sat": 1220000000001,
@@ -371,9 +367,9 @@
    "balance_sat": 1171999480001,
    "last_moved": "2026-11-23"
   },
-  "1PsyNJXs5p2G94g42vcDCMGQvhAUCGBSGU": {
-   "balance_sat": 1171567227773,
-   "last_moved": "2026-12-07"
+  "1LiTwSeexn7HjF5MR6ySYD6kGbV13dptJF": {
+   "balance_sat": 1168454721744,
+   "last_moved": "2026-12-15"
   },
   "1DK425WEUj7y8tEmvoSfbmGsbswgB5FFN": {
    "balance_sat": 1160997041766,
@@ -400,8 +396,12 @@
    "last_moved": "2025-05-12"
   },
   "1NErjmKLtdUxnh82Na1yaXnh1MapobQW3h": {
-   "balance_sat": 1138298260142,
-   "last_moved": "2026-12-07"
+   "balance_sat": 1138115227305,
+   "last_moved": "2026-12-15"
+  },
+  "1923qxU74HWWz75LgWTsPE4FT9Zyd6n6bv": {
+   "balance_sat": 1133684147223,
+   "last_moved": "2015-09-06"
   }
  }
 }
